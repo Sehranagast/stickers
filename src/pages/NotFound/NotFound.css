@@ -1,0 +1,28 @@
+.not-found {
+  background-color: #f0ead6;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+.not-found h2 {
+  color: #4a773c;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.not-found p {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+.back-link {
+  color: #4a773c;
+  text-decoration: none;
+  font-weight: bold;
+}
+.back-link:hover {
+  text-decoration: underline;
+}

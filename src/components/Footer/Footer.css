@@ -1,0 +1,22 @@
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 2rem 1rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+}
+
+.footer-container a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-container a:hover {
+  color: #ddd;
+}

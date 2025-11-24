@@ -1,0 +1,75 @@
+.sticker-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.2s ease;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sticker-card:hover {
+  transform: scale(1.03);
+}
+
+.sticker-card-image {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.sticker-card-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 3px;
+  color: #333;
+}
+
+.sticker-card-price {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #666;
+  font-weight: bold;
+}
+
+.sticker-card-button {
+  padding: 6px 12px;
+  font-size: 18px;
+  background-color: #b7aa8f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.sticker-card-button:hover {
+  background-color: #9e947c;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-content img {
+  max-width: 90vw;
+  max-height: 90vh;
+  border-radius: 8px;
+  box-shadow: 0 0 15px #000;
+}
+.sticker-card-image {
+  cursor: pointer;
+}

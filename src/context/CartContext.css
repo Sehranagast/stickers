@@ -1,0 +1,13 @@
+.cart-info {
+  padding: 16px;
+  background-color: #f4f1ed;
+  color: #333;
+  font-size: 14px;
+  text-align: center;
+}
+
+.cart-empty {
+  color: #777;
+  text-align: center;
+  padding: 40px 0;
+}

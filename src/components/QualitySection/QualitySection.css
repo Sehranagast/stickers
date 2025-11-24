@@ -1,0 +1,32 @@
+.quality-section {
+  background-color: #ffffff;
+  padding: 2rem 1rem;
+}
+.quality-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+.quality-container h2 {
+  color: #4a773c;
+  margin-bottom: 1rem;
+}
+.qualities {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+.quality-item {
+  max-width: 200px;
+}
+.quality-item h3 {
+  color: #4a773c;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+.quality-item p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0;
+}

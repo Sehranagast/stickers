@@ -1,0 +1,34 @@
+.shipping-selector {
+  background-color: #ffffff;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.shipping-selector h3 {
+  margin-top: 0;
+  color: #4a773c;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+.option {
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+.option.selected {
+  border-color: #4a773c;
+  background-color: #e6f4e6;
+}
+.option input {
+  margin-right: 0.5rem;
+}
+.option label {
+  cursor: pointer;
+  color: #333;
+}
+.option:hover {
+  border-color: #999;
+}

@@ -1,0 +1,38 @@
+.shipping-hero {
+  background-color: #f0ead6;
+  padding: 2rem 1rem;
+}
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.shipping-text {
+  max-width: 600px;
+}
+.shipping-text h1 {
+  color: #4a773c;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.shipping-text p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+.shipping-image {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 768px) {
+  .hero-container {
+    text-align: center;
+  }
+  .shipping-image {
+    margin-top: 1rem;
+  }
+}

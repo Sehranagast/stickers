@@ -1,0 +1,69 @@
+.home-hero {
+  background-color: #f5f5dc;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.home-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.home-hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.home-hero p {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.home-hero-button {
+  background-color: #7cb06d;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.home-hero-button:hover {
+  background-color: #6f9e62;
+}
+
+.home-featured {
+  background-color: #fff;
+  padding: 2rem 1rem;
+}
+
+.home-featured-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-featured h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.8rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.home-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .home-hero h1 {
+    font-size: 2rem;
+  }
+}

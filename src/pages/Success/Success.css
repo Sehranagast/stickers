@@ -1,0 +1,36 @@
+.status-page {
+  background-color: #f0ead6;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+.status-page h2 {
+  color: #4a773c;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+.status-page p {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  max-width: 400px;
+}
+.icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.success-icon {
+  color: #4a773c;
+}
+.back-link {
+  color: #4a773c;
+  text-decoration: none;
+  font-weight: bold;
+}
+.back-link:hover {
+  text-decoration: underline;
+}
